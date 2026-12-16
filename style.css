@@ -1,0 +1,35 @@
+/* Aspeto geral da página */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  text-align: center;
+}
+
+/* Título */
+h1 {
+  color: red;
+}
+
+/* Caixa onde se escreve o número */
+input {
+  font-size: 18px;
+  padding: 5px;
+  width: 80px;
+}
+
+/* Botão */
+button {
+  font-size: 18px;
+  padding: 5px 15px;
+  background-color: #f96167;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Zona onde aparece a tabuada */
+#resultado {
+  margin-top: 20px;
+  font-size: 20px;
+  line-height: 1.6;
+}
